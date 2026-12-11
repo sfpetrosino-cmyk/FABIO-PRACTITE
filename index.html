@@ -1,7 +1,20 @@
-<script type="module">
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Chatbot Demo</title>
+</head>
+<body>
+  <h1>Store Demo Page</h1>
+  <p>Click the chat icon in the bottom-right corner to talk to the assistant.</p>
+
+  <script type="module">
     import Chatbot from "https://cdn.jsdelivr.net/npm/flowise-embed/dist/web.js"
     Chatbot.init({
         chatflowid: "6d7ec780-e4ef-4c50-af03-b0a8d5540722",
         apiHost: "http://localhost:3000",
     })
-</script>
+  </script>
+</body>
+</html>
